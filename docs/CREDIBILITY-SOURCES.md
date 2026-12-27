@@ -94,3 +94,22 @@ Amir states that the university selected CyberLife to exhibit at the British Emb
 The Embassy crest is the original asset used by the [official British Embassy Dubai page](https://www.gov.uk/world/organisations/british-embassy-dubai), downloaded from its GOV.UK stylesheet: `https://www.gov.uk/assets/frontend/govuk_publishing_components/crests/org_crest_18px_x2-d7e9ca2aac7d1a9dacc57634cb4acf442e21f2744086a105cc8ec3618f13aeee.png`. The visible text says British Embassy, without inferring which UAE post hosts the exhibition. The crest remains unchanged.
 
 The CyberLife gallery image is an authored exhibition card, not a product screenshot, clinical result or invented patient record. Its editable source is `scripts/artwork/cyberlife.svg`; the gallery uses an optimised WebP. CyberLife is promoted from the additional-project list into the shared project-world data, preserving 15 unique projects.
+
+## November and December 2026 placings
+
+Three results sit in the shared awards grid and the `/work` list at the same size as the earlier ones.
+
+- Tatweer Hackathon, Edition 2: first place in Track 2, Community, with Silah is Amir's first-person claim, supplied 27 December 2026. The organisers' finalist list of 21 December names Silah in the Track 2 top ten, and their schedule puts the final in Mezaira'a, Liwa.
+- RTA hackathon: first place and AED 15,000 with Insiyab, November 2026, are supplied by Amir.
+- Dubai Airports Hackathon: second place and AED 30,000 with Marsad, November 2026, as reported by [International Airport Review](https://www.internationalairportreview.com/students-use-ai-to-tackle-airport-faults-fog-disruption-and-wayfinding-at-dubai-airports-hackathon/2318007.article). The card now leads with the placing.
+
+The [Tatweer Hackathon site](https://tatweerhackathon.com/) names two partners for Edition 2: Abu Dhabi University, academic partner, and Ma Hawa, Environment track sponsor. Both are labelled with that role; neither is presented as backing Silah. Other organisations are left out unless a source shows their part in this edition.
+
+| Local file | Official source |
+| --- | --- |
+| `tatweer-hackathon.png` | https://tatweerhackathon.com/brand/tree-mark.png, resized |
+| `ma-hawa.png` | Partner logo shown on https://tatweerhackathon.com/ |
+| `abu-dhabi-university.png` | Footer logo rendered from https://www.adu.ac.ae/ |
+| `rta.png` | Header logo rendered from https://www.rta.ae/ |
+
+The last three are transparent PNGs captured from the official pages at up to four times display size. The two partner marks are light-on-dark versions, so they sit on a navy plate.

@@ -2358,6 +2358,12 @@
 .award-cyberlife {
   background: #edf5ef;
 }
+.award-rta {
+  background: #fbefec;
+}
+.award-tatweer {
+  background: #edf2f8;
+}
 .award-logo {
   height: 48px;
   width: 160px;
@@ -2973,6 +2979,11 @@
 .award-partners { display: flex; align-items: center; gap: 28px; margin-bottom: 30px; }
 .award-partners .award-logo { margin-bottom: 0; }
 .award-partners .in5-logo { width: 62px; height: 62px; mix-blend-mode: multiply; }
+.award-partners .tatweer-logo { width: 65px; }
+/* Both partner marks are the organisations' own light-on-dark versions. */
+.partner-plate { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 16px; padding: 10px 14px; border-radius: 8px; background: #0c2340; }
+.partner-plate img { display: block; width: auto; height: 22px; }
+.partner-plate img:last-child { height: 18px; }
 .credential-in5 img { width: 65px !important; height: 55px !important; mix-blend-mode: multiply; }
 .credential-cyberlife .credential-identity {
   align-items: center;
@@ -2998,6 +3009,7 @@
   font-size: 30px;
 }
 @media (max-width:700px) { .award-partners { gap: 16px; } .award-partners .award-logo { max-width: 140px; } }
+@media (max-width:700px) { .award-partners .tatweer-logo { width: 57px; } .partner-plate { gap: 12px; padding: 9px 11px; } .partner-plate img { height: 18px; } .partner-plate img:last-child { height: 15px; } }
 
 @media (max-width: 360px) {
   .universe-hero { padding-top: 88px; }
