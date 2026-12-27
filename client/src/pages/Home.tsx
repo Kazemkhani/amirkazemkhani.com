@@ -311,18 +311,86 @@ export default function Home() {
               loading="lazy"
             />
             <h3>
-              <WordReveal
-                text={formatAED(30000)}
-                variant="sculpted"
-                paused={paused}
-              />
+              <WordReveal text="2nd place" variant="sculpted" paused={paused} />
             </h3>
-            <p className="award-title">Dubai Airports hackathon</p>
+            <p className="award-title">Dubai Airports Hackathon</p>
             <p>
-              Marsad won a prize and was presented to the CEO of Dubai Airports.
+              Marsad, built with Team Visionary, took second place and{" "}
+              {formatAED(30000)}. It was presented to the CEO of Dubai Airports.
+              November 2026.
             </p>
             <a href="#marsad">
               Explore Marsad <ArrowDown size={16} />
+            </a>
+          </article>
+          <article className="award-card award-rta">
+            <img
+              className="award-logo"
+              src="/credentials/rta.png"
+              alt="Roads and Transport Authority, Dubai"
+              loading="lazy"
+            />
+            <h3>
+              <WordReveal text="1st place" variant="sculpted" paused={paused} />
+            </h3>
+            <p className="award-title">
+              Roads and Transport Authority hackathon
+            </p>
+            <p>
+              Insiyab finds where Dubai’s bus timetable runs too tight, and its
+              voice agents gather staff reports. {formatAED(15000)}, November
+              2026.
+            </p>
+            <p className="award-detail">
+              Student prototype, built as a team. Not an RTA product.
+            </p>
+            <a
+              href="https://insiyab.amirkazemkhani.com"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Explore Insiyab <ArrowUpRight size={16} />
+            </a>
+          </article>
+          <article className="award-card award-tatweer">
+            <div className="award-partners">
+              <img
+                className="award-logo tatweer-logo"
+                src="/credentials/tatweer-hackathon.png"
+                alt="Tatweer Hackathon"
+                loading="lazy"
+              />
+              <span className="partner-plate">
+                <img
+                  src="/credentials/abu-dhabi-university.png"
+                  alt="Abu Dhabi University, academic partner"
+                  loading="lazy"
+                />
+                <img
+                  src="/credentials/ma-hawa.png"
+                  alt="Ma Hawa, Environment track sponsor"
+                  loading="lazy"
+                />
+              </span>
+            </div>
+            <h3>
+              <WordReveal text="1st place" variant="sculpted" paused={paused} />
+            </h3>
+            <p className="award-title">Tatweer Hackathon · Community track</p>
+            <p>
+              Silah turns a phone call into an online shop for small sellers in
+              Al Dhafra. Final held in Liwa, December 2026.
+            </p>
+            <p className="award-detail">
+              Hackathon partners: Abu Dhabi University, academic partner, and Ma
+              Hawa, Environment track sponsor.
+            </p>
+            <a
+              href="https://silah.amirkazemkhani.com"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Explore Silah <ArrowUpRight size={16} />
             </a>
           </article>
           <article className="award-card award-cyberlife">
